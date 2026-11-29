@@ -193,6 +193,20 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.1/Haoyong-0.3.1.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="30pbF5MBvbgLzJKJPYrk+xzJfDe8X5Vr7m13YqE+4h7GR5uTIyRDXjlVej3exTTBBp65MzbKn+BmRu1E7qtzCA==" length="34489457"/>
     </item>
+    <item>
+      <title>0.3.2</title>
+      <pubDate>Sun, 29 Nov 2026 22:47:45 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>安装说明改为手动添加优先：新版 macOS（27）不让 App 自己启用输入法，装好后请在「系统设置 › 键盘 › 输入法 › 编辑… › ＋」的「简体中文」里添加「好用输入法」（英文系统里叫 Haoyong Pinyin）</li>
+<li>输入法列表的名字跟着系统语言：中文系统显示「好用输入法」，英文系统显示 Haoyong Pinyin；想全中文，把「系统设置 › 通用 › 语言与地区」里的简体中文拖到第一位</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.2/Haoyong-0.3.2.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="mXsRHrSeb3MWL9xIJeKl2GW2ZWWwikFytTiqYlpFLIwzIQlGnI3+8/uYdIwXvxU9xDJ9RvEfq5c0v11mVd8rDA==" length="34489569"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
