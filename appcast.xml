@@ -163,6 +163,22 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.2.9/Haoyong-0.2.9.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="E1up+okz1ceBc6pHpRsVzv/DeYpCN2BVauG42x1K2yyPT/yEc5JGoPQcDkU0WWI7wmzNaQo2RbN5lThR84fJCQ==" length="34376727"/>
     </item>
+    <item>
+      <title>0.3.0</title>
+      <pubDate>Sun, 29 Nov 2026 21:42:38 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>新增「好用账号」同步：在设置 → 同步里选「好用账号（haoyong.app）」，用邮箱登录后就能和 Windows 版互相同步选词记录和自定义词条</li>
+<li>第二台设备登录同一个账号后，仍要输入第一台设备的恢复码；数据在本机加密后才上传，服务器上只有密文</li>
+<li>在 haoyong.app/devices 可以看到、移除已登录的电脑；关闭同步时可以顺便删除服务器上的数据、退出登录</li>
+<li>只有 Mac 的话，iCloud 仍是推荐的同步方式</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.0/Haoyong-0.3.0.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="WkBd/r3OhX9jeWa0REaQD+N3EtKsE1OLD8tq7SKj37Lj7GX7Uzsb1bkrKq/EkvrwGw5rvkC3z1qH9Q2bzegGCw==" length="34489474"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
