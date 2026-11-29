@@ -207,6 +207,21 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.2/Haoyong-0.3.2.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="mXsRHrSeb3MWL9xIJeKl2GW2ZWWwikFytTiqYlpFLIwzIQlGnI3+8/uYdIwXvxU9xDJ9RvEfq5c0v11mVd8rDA==" length="34489569"/>
     </item>
+    <item>
+      <title>0.3.3</title>
+      <pubDate>Sun, 29 Nov 2026 23:09:42 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>设置「通用」顶部新增字数统计面板：今天、今天的速度、累计三个数字，加最近 7 天的柱状图</li>
+<li>字数统计跟着同步走：开了同步时，菜单栏和设置里显示所有设备（包括 Windows 版）的合计；每台设备每天的字数（只有数字，不含内容）加密后随同步上传</li>
+<li>「清空统计」改为「清空本机统计」，只清这台电脑的</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.3/Haoyong-0.3.3.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="y0y2e+lEBdW0+n5zfEXwsjzzF/jKUqbR8ypptMwj990uqQnq+yaL0fCJueEQCWETk4dZFJZszEdgbLe/fC9RDg==" length="34535796"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
