@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>好用输入法 Windows 版</title>
+    <link>https://github.com/yihuashub/haoyong-releases</link>
+    <description>好用输入法 Windows 版的更新</description>
+    <language>zh-CN</language>
+    <!-- ITEMS -->
+    <item>
+      <title>0.3.0</title>
+      <pubDate>Sun, 29 Nov 2026 22:04:39 +0000</pubDate>
+      <sparkle:version>0.3.0</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0.19045</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>好用输入法第一个 Windows 版。和 Mac 版 0.3.0 功能对齐，学习记录和自定义词条可以和 Mac 互相同步。</p>
+<ul>
+<li>整句输入：万象词库，可以在设置里下载语法模型（约 400 MB），整句首选更准</li>
+<li>按你的选择调整候选顺序，参考前一两个字；学到的东西在设置里能看、能删</li>
+<li>打错键纠错、模糊音、自定义词条、候选里带 emoji</li>
+<li>六款皮肤，支持竖排；托盘图标里能看今天打了多少字</li>
+<li>端到端加密同步：好用账号（haoyong.app，和 Mac 互通）、共享文件夹或 WebDAV；服务器上只有密文</li>
+<li>每天检查一次新版本，有新版本时托盘提示</li>
+</ul>
+<p>安装：</p>
+<ul>
+<li>需要 Windows 10 22H2 或 Windows 11（x64），安装要管理员权限</li>
+<li>安装包没有代码签名，Windows 可能提示「Windows 已保护你的电脑」：点「更多信息」→「仍要运行」</li>
+<li>装好后：设置 → 时间和语言 → 语言和区域 → 中文（简体）→ 语言选项 → 添加键盘 →「好用输入法」，按 Win + 空格切换</li>
+<li>已经打开的程序要重新打开才能用上；重新登录 Windows 最干净</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/windows-v0.3.0/Haoyong-0.3.0-x64.msi" sparkle:os="windows-x64" sparkle:installerArguments="/passive" length="29360128" type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
