@@ -179,6 +179,20 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.0/Haoyong-0.3.0.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="WkBd/r3OhX9jeWa0REaQD+N3EtKsE1OLD8tq7SKj37Lj7GX7Uzsb1bkrKq/EkvrwGw5rvkC3z1qH9Q2bzegGCw==" length="34489474"/>
     </item>
+    <item>
+      <title>0.3.1</title>
+      <pubDate>Sun, 29 Nov 2026 22:09:50 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>输入法列表里的名字从「好用拼音」改为「好用输入法」，和 App 名称一致；英文系统下显示 Haoyong Pinyin</li>
+<li>更新后如果列表里显示的还是旧名字，切换到别的输入法再切回来，或注销重新登录一次</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.1/Haoyong-0.3.1.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="30pbF5MBvbgLzJKJPYrk+xzJfDe8X5Vr7m13YqE+4h7GR5uTIyRDXjlVej3exTTBBp65MzbKn+BmRu1E7qtzCA==" length="34489457"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
