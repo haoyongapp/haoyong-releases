@@ -80,3 +80,13 @@
   render();
 
 })();
+
+// 链接到常见问题里的某一条（如 #faq-windows）时把它展开
+(function () {
+  function openHash() {
+    var el = location.hash && document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === "DETAILS") el.open = true;
+  }
+  window.addEventListener("hashchange", openHash);
+  openHash();
+})();
