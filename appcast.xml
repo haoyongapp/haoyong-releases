@@ -267,6 +267,20 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.6/Haoyong-0.3.6.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="tmb45mQoueANevczxx6idilyorFNwY41VaZ3Uqn4Odk6KjtH/atnmzqxdQ6QRQqvfkS1GMxAPaUOhpaG7HHXCg==" length="34559363"/>
     </item>
+    <item>
+      <title>0.3.7</title>
+      <pubDate>Mon, 30 Nov 2026 16:38:27 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.3.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>打开设置时，键盘焦点位于侧边栏，避免误触页面中的按钮</li>
+<li>删除语法模型前需要确认</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.7/Haoyong-0.3.7.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="fkh4x5QmXPKSTDXgGmIgMwomEuvRKNgGscutqVJb2vC8pzw2rcl1PYuNaGD3AHcrsxbqqKeyM8oJJrp0S9D6AQ==" length="34561315"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
