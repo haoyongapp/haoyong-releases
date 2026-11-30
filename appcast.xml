@@ -253,6 +253,20 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.5/Haoyong-0.3.5.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="Ru16/a5cUze8Vv+0fjfO4gJX3+F9PTiw/KkL2rHPxm/QsU9YCHt36u2Gb44QnGuOy0LLWawI65O8G3VEURWaDQ==" length="34559599"/>
     </item>
+    <item>
+      <title>0.3.6</title>
+      <pubDate>Mon, 30 Nov 2026 14:55:53 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>界面文字全面改为规范书面语：设置、菜单、通知、对话框和错误信息的表述更准确、统一</li>
+<li>正式版只提供「好用」词库，设置中不再显示只有一个选项的「词库」一节</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.6/Haoyong-0.3.6.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="tmb45mQoueANevczxx6idilyorFNwY41VaZ3Uqn4Odk6KjtH/atnmzqxdQ6QRQqvfkS1GMxAPaUOhpaG7HHXCg==" length="34559363"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
