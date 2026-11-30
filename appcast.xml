@@ -222,6 +222,22 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.3/Haoyong-0.3.3.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="y0y2e+lEBdW0+n5zfEXwsjzzF/jKUqbR8ypptMwj990uqQnq+yaL0fCJueEQCWETk4dZFJZszEdgbLe/fC9RDg==" length="34535796"/>
     </item>
+    <item>
+      <title>0.3.4</title>
+      <pubDate>Mon, 30 Nov 2026 00:17:06 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>模糊音细分成 11 项（z/c/s = zh/ch/sh、f = h、n = l、r = l、an/en/in/ian/uan 前后鼻音），和 Windows 版一致，可以全部打开 / 全部关闭；以前开过的设置会自动换成对应的细项</li>
+<li>领域词包可以全选 / 全不选</li>
+<li>字数统计放回「输入」下面，柱状图更清爽</li>
+<li>设置里新增「输入法名称」：英文系统里输入法列表显示 Haoyong Pinyin，这里说明怎么改成显示「好用输入法」</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.4/Haoyong-0.3.4.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="80YqmxjYYiPujte+g4eE2QJ8Z5gdBc+FgpMqdb4WQ0yFxr6Hqztj2JA84Fnr5eR7oGZhennnUh5NgN+xrh44Cw==" length="34560017"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
