@@ -238,6 +238,21 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.4/Haoyong-0.3.4.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="80YqmxjYYiPujte+g4eE2QJ8Z5gdBc+FgpMqdb4WQ0yFxr6Hqztj2JA84Fnr5eR7oGZhennnUh5NgN+xrh44Cw==" length="34560017"/>
     </item>
+    <item>
+      <title>0.3.5</title>
+      <pubDate>Mon, 30 Nov 2026 03:19:14 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>设置「通用」页和 Windows 版的顺序一致：词库 → 语法模型 → 领域词包 → 输入 → 字数统计 → 模糊音 → 学习 → 默认英文的 App</li>
+<li>词库只列出能用的：以前设置里也能选「雾凇拼音」，但正式版不带它，选了会打不了字</li>
+<li>去掉「输入法名称」一节：输入法列表里的名字跟着系统语言走，在 App 里改不了</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.5/Haoyong-0.3.5.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="Ru16/a5cUze8Vv+0fjfO4gJX3+F9PTiw/KkL2rHPxm/QsU9YCHt36u2Gb44QnGuOy0LLWawI65O8G3VEURWaDQ==" length="34559599"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
