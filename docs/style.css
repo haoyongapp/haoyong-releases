@@ -174,12 +174,10 @@ h2,h3{font-weight:500;text-wrap:balance}
 .track{position:relative;height:var(--u);border:1.5px solid var(--red);background:
   repeating-linear-gradient(90deg,transparent 0 calc(10% - 1px),var(--red-hair) calc(10% - 1px) 10%),var(--paper)}
 .fill{position:absolute;left:0;top:0;bottom:0;width:calc(var(--v)*1%);background:var(--ink)}
-.bar.other .fill{background:transparent;border:2px dashed var(--red);border-left:0}
 .val{font:500 40px/1 var(--kai);font-variant-numeric:tabular-nums}
 .bar.main .track{height:calc(var(--u)*2)}
 .bar.main .who{font-size:22px;font-weight:600;color:var(--ink)}
 .bar.main .val{font-size:64px}
-.bar.other .val{color:var(--red-ink)}
 .bar.plain .fill{background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 7px)}
 .accuracy .foot{margin-top:var(--u);font-size:14px;color:var(--ink-2)}
 
