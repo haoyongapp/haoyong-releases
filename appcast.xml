@@ -281,6 +281,21 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.7/Haoyong-0.3.7.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="fkh4x5QmXPKSTDXgGmIgMwomEuvRKNgGscutqVJb2vC8pzw2rcl1PYuNaGD3AHcrsxbqqKeyM8oJJrp0S9D6AQ==" length="34561315"/>
     </item>
+    <item>
+      <title>0.3.8</title>
+      <pubDate>Wed, 02 Dec 2026 21:00:59 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.3.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>开启模糊音后，读音与输入一致的候选词排在前面：例如全部开启时输入 fan，「饭」位于第 3 位，不再被「放」「含」等挤到第 2 页</li>
+<li>在某个输入码下选过的模糊音候选词仍按选词习惯排序</li>
+<li>已开启模糊音的用户更新后，输入法会自动重新部署一次（约 10 秒）</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.8/Haoyong-0.3.8.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="P2zgdAGUeSaYHxUi+LBF+F5HCQ5+92ZRUA4MyBlSyhp60ikDCikr7XhrrXLEem9oiPM+9HSpdqasSyAEwC0BAA==" length="34583696"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
