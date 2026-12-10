@@ -296,6 +296,22 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.8/Haoyong-0.3.8.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="P2zgdAGUeSaYHxUi+LBF+F5HCQ5+92ZRUA4MyBlSyhp60ikDCikr7XhrrXLEem9oiPM+9HSpdqasSyAEwC0BAA==" length="34583696"/>
     </item>
+    <item>
+      <title>0.3.9</title>
+      <pubDate>Thu, 10 Dec 2026 17:40:47 +0000</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.3.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>中文状态下输入网址、邮箱、数字或英文句子后按「.」，输出英文句点「.」：例如 www.example.com、3.14</li>
+<li>输入 www 或在 www.、@ 之后输入时按「.」，输入码原样上屏</li>
+<li>发现新版本时弹出更新窗口（每个版本提示一次）；输入法菜单中仍保留「更新到 …」</li>
+<li>每日检查更新时会发送随机生成的安装编号、版本号和系统版本，用于统计使用人数；关闭「每天自动检查更新」后不再发送</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.9/Haoyong-0.3.9.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="nZrDYwJuRj2XJ0kCyp/Jj2iWsj7sSYIKRY/Pt06nq7rwjHFB0Z79M5zGdhMrntR6JpoNj7IvHpwBh9QNohL4Ag==" length="34613821"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
