@@ -312,6 +312,20 @@
       ]]></description>
       <enclosure url="https://github.com/yihuashub/haoyong-releases/releases/download/v0.3.9/Haoyong-0.3.9.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="nZrDYwJuRj2XJ0kCyp/Jj2iWsj7sSYIKRY/Pt06nq7rwjHFB0Z79M5zGdhMrntR6JpoNj7IvHpwBh9QNohL4Ag==" length="34613821"/>
     </item>
+    <item>
+      <title>0.3.10</title>
+      <pubDate>Thu, 10 Dec 2026 18:01:47 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>修复：打开设置窗口或更新窗口时，如果输入法进程意外退出，将无法输入，直到关闭设置窗口。现在设置窗口会在约 3 秒内自动重新启动输入法</li>
+<li>更新源移至 github.com/haoyongapp/haoyong-releases（旧地址自动跳转，不影响已安装的版本）</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/haoyongapp/haoyong-releases/releases/download/v0.3.10/Haoyong-0.3.10.pkg" sparkle:installationType="package" type="application/octet-stream" sparkle:edSignature="f064dUEeGZ2lpcmN09vd1wpV7/LOs8hcoFWMiBg0CgkoAPIZGYZ50aME+w0dKNW7x7tP6AaPY8EB8kG3ByFoBg==" length="34618325"/>
+    </item>
     <!-- ITEMS -->
   </channel>
 </rss>
