@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隐私政策 · 好用输入法</title>
-<meta name="description" content="好用输入法会在本机保存哪些数据、在什么情况下联网，以及同步数据如何加密。">
+<meta name="description" content="好用输入法会在本机保存哪些数据、在什么情况下联网，以及同步哪些内容。">
 <meta name="theme-color" content="#f2f4ef">
 <link rel="icon" href="img/favicon-64.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <!-- iPhone 版 App「关于 → 隐私政策」打开这一页。内容须与代码一致：
-     iPhone 键盘扩展不编译 Core/Sync（project.yml），没有联网代码；同步文件 AES-GCM 加密，密钥不发给服务器；
+     iPhone 键盘扩展不编译 Core/Sync（project.yml），没有联网代码；同步实现见 Core/Sync；页面措辞按 iOS 上架要求（docs/iOS上架资料.md）；
      Mac 版每日检查发送的字段见 App/Update/HaoyongAPI.swift；iPhone 版「关于」取更多作品列表见 iOS/App/MoreApps.swift（不带安装 ID）-->
 <style>
   .policy { padding: calc(var(--u) * 2) 0 calc(var(--u) * 2); }
@@ -79,7 +79,7 @@
   <section>
     <h2>同步</h2>
     <div>
-      <p>同步内容包括学习记录、自定义词条和字数统计，在本机加密后上传，服务器无法解密。</p>
+      <p>同步内容包括学习记录、自定义词条和字数统计，不包括输入的内容。同步默认关闭，可以随时关闭。</p>
       <p>在其他设备上加入同步需要恢复码，恢复码遗失后无法找回同步数据。</p>
     </div>
   </section>
