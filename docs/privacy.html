@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 好用输入法</title>
+<meta name="description" content="好用输入法会在本机保存哪些数据、在什么情况下联网，以及同步数据如何加密。">
+<meta name="theme-color" content="#f2f4ef">
+<link rel="icon" href="img/favicon-64.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<!-- iPhone 版 App「关于 → 隐私政策」打开这一页。内容须与代码一致：
+     iPhone 键盘扩展不编译 Core/Sync（project.yml），没有联网代码；同步文件 AES-GCM 加密，密钥不发给服务器；
+     Mac 版每日检查发送的字段见 App/Update/HaoyongAPI.swift -->
+<style>
+  .policy { padding: calc(var(--u) * 2) 0 calc(var(--u) * 2); }
+  /* 标题不用楷体：站点的楷体是按首页用字裁的子集，这一页的字很多不在里面，会一半楷体一半黑体 */
+  .policy h1 { font: 600 clamp(32px, 4vw, 48px)/1.25 var(--sans); margin-bottom: calc(var(--u) / 2); }
+  .policy .lead { color: var(--ink-2); max-width: 36em; margin-bottom: var(--u); }
+  .policy section { border-top: 1px solid var(--red-line); padding: calc(var(--u) / 2) 0 calc(var(--u) / 2); display: grid; grid-template-columns: calc(var(--u) * 5) 1fr; gap: 0 var(--u); }
+  .policy h2 { font: 600 20px/1.6 var(--sans); }
+  .policy section p, .policy section li { max-width: 36em; }
+  .policy section p + p, .policy section p + ul, .policy section ul + p { margin-top: 10px; }
+  .policy ul { padding-left: 1.2em; }
+  .policy .tag-p { display: inline-block; font-size: 14px; color: var(--red-ink); border: 1px solid var(--red-line); padding: 0 8px; margin-right: 6px; line-height: 1.6; }
+  .policy .updated { color: var(--ink-2); font-size: 15px; margin-top: var(--u); }
+  @media (max-width: 860px) {
+    .policy section { grid-template-columns: 1fr; gap: 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+<header class="top">
+  <a class="brand" href="./" aria-label="好用输入法 首页"><img src="img/icon-256.webp" width="34" height="34" alt="">好用输入法</a>
+</header>
+
+<main class="policy">
+  <h1>隐私政策</h1>
+  <p class="lead">好用输入法不上传你输入的文本。适用于 Mac、Windows 和 iPhone 版。</p>
+
+  <section>
+    <h2>学习记录</h2>
+    <div>
+      <p>好用输入法只记录「输入码 → 所选候选词」和「前 1–2 个字 → 所选候选词」的选择次数，用来调整候选词顺序。完整的句子从不保存。</p>
+      <p>学习记录保存在本机，可以在设置中查看、删除或关闭。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>字数统计</h2>
+    <div>
+      <p>只统计每天输入的汉字数量和打字时长，不记录内容。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>联网</h2>
+    <div>
+      <p>好用输入法只会在以下情况联网：</p>
+      <ul>
+        <li>你开启了多设备同步。</li>
+        <li>你点了「下载语法模型」。</li>
+        <li><span class="tag-p">Mac</span><span class="tag-p">Windows</span>每天检查一次有没有新版本，可以在设置中关闭。</li>
+      </ul>
+      <p>不包含任何第三方统计或广告组件。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>iPhone 键盘</h2>
+    <div>
+      <p>键盘不包含任何联网代码，打开「完全访问」后也不会连接网络。</p>
+      <p>「完全访问」只用于按键震动，以及与好用输入法 App 交换数据。不打开时，键盘照常可用。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>同步</h2>
+    <div>
+      <p>同步内容包括学习记录、自定义词条和字数统计，在本机加密后上传，服务器无法解密。</p>
+      <p>在其他设备上加入同步需要恢复码，恢复码遗失后无法找回同步数据。</p>
+    </div>
+  </section>
+
+  <p class="updated">更新于 2026 年 12 月 12 日</p>
+</main>
+
+<footer class="bottom">
+  <p><a href="./">返回好用输入法首页</a></p>
+</footer>
+
+</div>
+</body>
+</html>
