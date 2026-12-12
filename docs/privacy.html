@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="style.css">
 <!-- iPhone 版 App「关于 → 隐私政策」打开这一页。内容须与代码一致：
      iPhone 键盘扩展不编译 Core/Sync（project.yml），没有联网代码；同步文件 AES-GCM 加密，密钥不发给服务器；
-     Mac 版每日检查发送的字段见 App/Update/HaoyongAPI.swift -->
+     Mac 版每日检查发送的字段见 App/Update/HaoyongAPI.swift；iPhone 版「关于」取更多作品列表见 iOS/App/MoreApps.swift（不带安装 ID）-->
 <style>
   .policy { padding: calc(var(--u) * 2) 0 calc(var(--u) * 2); }
   /* 标题不用楷体：站点的楷体是按首页用字裁的子集，这一页的字很多不在里面，会一半楷体一半黑体 */
@@ -62,6 +62,7 @@
         <li>你开启了多设备同步。</li>
         <li>你点了「下载语法模型」。</li>
         <li><span class="tag-p">Mac</span><span class="tag-p">Windows</span>每天检查一次有没有新版本，可以在设置中关闭。</li>
+        <li><span class="tag-p">iPhone</span>打开 App 的「关于」时，获取「更多作品」列表，不发送任何标识。</li>
       </ul>
       <p>不包含任何第三方统计或广告组件。</p>
     </div>
