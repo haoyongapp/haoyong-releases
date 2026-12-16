@@ -5,37 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隐私政策 · 好用输入法</title>
 <meta name="description" content="好用输入法会在本机保存哪些数据、在什么情况下联网，以及同步哪些内容。">
-<meta name="theme-color" content="#f2f4ef">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="img/favicon-64.png" type="image/png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=1216">
 <!-- iPhone 版 App「关于 → 隐私政策」打开这一页。内容须与代码一致：
      iPhone 键盘扩展不编译 Core/Sync（project.yml），没有联网代码；同步实现见 Core/Sync；页面措辞按 iOS 上架要求（docs/iOS上架资料.md）；
      Mac 版每日检查发送的字段见 App/Update/HaoyongAPI.swift；iPhone 版「关于」取更多作品列表见 iOS/App/MoreApps.swift（不带安装 ID）-->
-<style>
-  .policy { padding: calc(var(--u) * 2) 0 calc(var(--u) * 2); }
-  /* 标题不用楷体：站点的楷体是按首页用字裁的子集，这一页的字很多不在里面，会一半楷体一半黑体 */
-  .policy h1 { font: 600 clamp(32px, 4vw, 48px)/1.25 var(--sans); margin-bottom: calc(var(--u) / 2); }
-  .policy .lead { color: var(--ink-2); max-width: 36em; margin-bottom: var(--u); }
-  .policy section { border-top: 1px solid var(--red-line); padding: calc(var(--u) / 2) 0 calc(var(--u) / 2); display: grid; grid-template-columns: calc(var(--u) * 5) 1fr; gap: 0 var(--u); }
-  .policy h2 { font: 600 20px/1.6 var(--sans); }
-  .policy section p, .policy section li { max-width: 36em; }
-  .policy section p + p, .policy section p + ul, .policy section ul + p { margin-top: 10px; }
-  .policy ul { padding-left: 1.2em; }
-  .policy .tag-p { display: inline-block; font-size: 14px; color: var(--red-ink); border: 1px solid var(--red-line); padding: 0 8px; margin-right: 6px; line-height: 1.6; }
-  .policy .updated { color: var(--ink-2); font-size: 15px; margin-top: var(--u); }
-  @media (max-width: 860px) {
-    .policy section { grid-template-columns: 1fr; gap: 6px; }
-  }
-</style>
 </head>
 <body>
-<div class="sheet">
-
-<header class="top">
-  <a class="brand" href="./" aria-label="好用输入法 首页"><img src="img/icon-256.webp" width="34" height="34" alt="">好用输入法</a>
+<header class="top wrap">
+  <a class="brand" href="./"><img src="img/icon-256.webp" width="42" height="42" alt="">好用输入法</a>
+  <a class="top-dl" href="./">返回首页</a>
 </header>
-
-<main class="policy">
+<main class="policy wrap">
   <h1>隐私政策</h1>
   <p class="lead">好用输入法不上传你输入的文本。适用于 Mac、Windows 和 iPhone 版。</p>
 
@@ -88,10 +70,8 @@
   <p class="updated">更新于 2026 年 12 月 16 日</p>
 </main>
 
-<footer class="bottom">
-  <p><a href="./">返回好用输入法首页</a></p>
+<footer class="bottom wrap">
+  <a href="./">返回好用输入法首页</a><a href="https://apps.apple.com/app/id6846534245">在 App Store 下载 iPhone 版 ↗</a>
 </footer>
-
-</div>
 </body>
 </html>

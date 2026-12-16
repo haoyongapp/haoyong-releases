@@ -1,13 +1,9 @@
-// 首屏演示：打 l，选三次「了」，「了」排到第一，标语后半句跟着描实
 (() => {
-  document.documentElement.classList.add("js");
 
   const input = document.getElementById("demo-input");
   const list = document.getElementById("cands");
   const msg = document.getElementById("demo-msg");
   const again = document.getElementById("again");
-  const tallies = [...document.querySelectorAll(".tally .t")];
-  const groups = [1, 2, 3].map(g => [...document.querySelectorAll(`.hero .ch[data-g="${g}"]`)]);
   const TARGET = "了";
   let picks = 0;
 
@@ -19,7 +15,7 @@
     if (v !== "l") {
       const li = document.createElement("li");
       li.className = "none";
-      li.textContent = v ? "这里只演示 l，删掉重打试试" : "打 l";
+      li.textContent = v ? "这里演示小写字母 l，请删掉重打" : "打 l";
       list.append(li);
       return;
     }
@@ -37,19 +33,17 @@
 
   function pick(ch) {
     if (ch !== TARGET) {
-      msg.textContent = `选了「${ch}」。它也会记下来，不过这里只看「了」。`;
+      msg.textContent = `你选了「${ch}」。试试点选「了」，看看它的顺序怎么变。`;
       return;
     }
     if (picks >= 3) {
-      msg.textContent = "「了」已经排在第一了。按 1 或空格就上屏。";
+      msg.textContent = "「了」已排在第一位。点「再试一次」可重新演示。";
       return;
     }
     picks += 1;
-    tallies[picks - 1].classList.add("on");
-    groups[picks - 1].forEach((el, i) => setTimeout(() => el.classList.add("on"), i * 140));
     msg.textContent = picks < 3
       ? `第 ${picks} 次选「了」。再选 ${3 - picks} 次。`
-      : "记住了：下次打 l，「了」排第一。";
+      : "记住了！下次打 l，「了」排第一。";
     if (picks === 3) {
       again.hidden = false;
       render();
@@ -58,11 +52,9 @@
 
   function reset() {
     picks = 0;
-    tallies.forEach(t => t.classList.remove("on"));
-    groups.flat().forEach(el => el.classList.remove("on"));
     again.hidden = true;
     input.value = "l";
-    msg.textContent = "别的输入法给你「来」。选三次「了」，看看会怎样。";
+    msg.textContent = "这是一段选词演示，记录仅在本页生效。";
     render();
     input.focus();
   }
@@ -90,3 +82,36 @@
   window.addEventListener("hashchange", openHash);
   openHash();
 })();
+
+// 只在本页预览，不读取系统输入或位置。
+function wireChoices(selector, onChange) {
+  const choices = document.querySelectorAll(selector);
+  for (const button of choices) {
+    button.addEventListener("click", () => {
+      for (const item of choices) item.setAttribute("aria-pressed", String(item === button));
+      onChange(button);
+    });
+  }
+}
+wireChoices("[data-preview]", button => {
+  const cat = button.dataset.preview;
+  document.getElementById("keyboard").dataset.cat = cat;
+  document.getElementById("cat-name").textContent = button.textContent;
+  document.getElementById("cat").src = "img/" + cat + "-portrait.png";
+  document.querySelector(".keyboard img").alt = cat === "roman"
+    ? "Roman 深蓝星空键盘，空格键上趴着一只小黑猫"
+    : "卡卡暖橙格纹键盘，空格键上趴着一只火焰布偶猫";
+});
+
+const examples = {
+  "correction-detail": "我已经发给你了",
+  "starlight-mixed": "给我发个 email",
+  "numbers-calculator": "128 + 567 = 695"
+};
+wireChoices("[data-shot]", button => {
+  const shot = button.dataset.shot;
+  document.getElementById("example-text").textContent = examples[shot];
+  const keyboard = document.getElementById("example-keyboard");
+  keyboard.alt = button.querySelector("b").textContent + "键盘示例";
+  keyboard.src = "img/" + shot + ".webp";
+});

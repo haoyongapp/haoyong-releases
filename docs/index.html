@@ -3,186 +3,138 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>好用输入法：注重隐私，还更懂你的拼音输入法（Mac、Windows）</title>
-<meta name="description" content="Mac 和 Windows 上的免费拼音输入法。你打的字只留在本机；会学你的选择和上下文，打错也能纠正。装上语法模型后整句首选准确率 91.8%。">
-<meta property="og:title" content="好用输入法：注重隐私，还更懂你的输入法">
-<meta property="og:description" content="Mac 和 Windows 上的免费拼音输入法。你打的字只留在本机，打得越多，首选越准。">
+<title>好用输入法 · iPhone、Mac 和 Windows 上的离线拼音输入法</title>
+<meta name="description" content="免费、无广告的中文拼音输入法。输入内容留在本机，按你的选词习惯调整候选顺序，支持拼音纠错、中英混输和多设备同步。下载 iPhone、Mac 和 Windows 版。">
+<meta property="og:title" content="好用输入法 · 注重隐私，还更懂你的输入法">
+<meta property="og:description" content="离线输入，智能纠错，常用词越打越顺手。支持 iPhone、Mac 和 Windows。">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#f2f4ef">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="img/favicon-64.png" type="image/png">
-<link rel="preload" href="fonts/wenkai-site.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=1216">
+<script src="main.js?v=1216" defer></script>
 </head>
-<body>
-<div class="sheet">
-
-<header class="top">
-  <a class="brand" href="#top" aria-label="好用输入法 首页"><img src="img/icon-256.webp" width="34" height="34" alt="">好用输入法</a>
-  <nav aria-label="页面导航">
-    <a href="#privacy">隐私</a><a href="#learn">怎么学你</a><a href="#accuracy">准确率</a><a href="#features">功能</a><a href="#faq">常见问题</a>
-  </nav>
-  <div class="name" aria-hidden="true">姓名<u>你</u></div>
-  <a class="top-dl dl" href="https://github.com/haoyongapp/haoyong-releases/releases/download/v0.3.10/Haoyong-0.3.10.pkg">下载</a>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="iphone" viewBox="0 0 24 24"><rect x="5.5" y="1.5" width="13" height="21" rx="3"/><path d="M10 4h4M11 20h2"/></symbol>
+  <symbol id="mac" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M1 20h22"/></symbol>
+  <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></symbol>
+  <symbol id="link" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+</svg>
+<header class="top wrap">
+  <a class="brand" href="#top"><img src="img/icon-256.webp" width="42" height="42" alt="">好用输入法</a>
+  <nav aria-label="页面导航"><a href="#features">输入体验</a><a href="#learn">个性化</a><a href="#privacy">隐私</a><a href="#faq">常见问题</a></nav>
+  <a class="top-dl" href="#install">免费下载 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M4 21h16"/></svg></a>
 </header>
-
-<main id="top">
-
-<section class="hero">
-  <h1 class="copybook" aria-label="注重隐私，还更懂你的输入法">
-    <span class="ch ink" aria-hidden="true"><span>注</span></span><span class="ch ink" aria-hidden="true"><span>重</span></span><span class="ch ink" aria-hidden="true"><span>隐</span></span><span class="ch ink" aria-hidden="true"><span>私</span></span><span class="ch ink punct" aria-hidden="true"><span>，</span></span><span class="ch" data-g="1" aria-hidden="true"><span>还</span></span><span class="ch" data-g="1" aria-hidden="true"><span>更</span></span><span class="ch" data-g="1" aria-hidden="true"><span>懂</span></span><span class="ch" data-g="2" aria-hidden="true"><span>你</span></span><span class="ch" data-g="2" aria-hidden="true"><span>的</span></span><span class="ch" data-g="2" aria-hidden="true"><span>输</span></span><span class="ch" data-g="3" aria-hidden="true"><span>入</span></span><span class="ch" data-g="3" aria-hidden="true"><span>法</span></span>
-  </h1>
-
-  <div class="hero-copy">
-    <p class="lede">好用输入法是 Mac 和 Windows 上的拼音输入法。你打的字只留在你自己的电脑里，打得越多，它的首选越准。</p>
-    <div class="cta">
-      <a class="btn dl" href="https://github.com/haoyongapp/haoyong-releases/releases/download/v0.3.10/Haoyong-0.3.10.pkg">
-        <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 3v12m0 0-5-5m5 5 5-5M4 19h14"/></svg>下载 Mac 版</a>
-      <a class="btn alt dl-win" href="https://github.com/haoyongapp/haoyong-releases/releases/download/windows-v0.3.0/Haoyong-0.3.0-x64.msi">
-        <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 3v12m0 0-5-5m5 5 5-5M4 19h14"/></svg>下载 Windows 版</a>
-      <p class="fine">免费 · Mac 版 34 MB，macOS 14 及以上，Apple 芯片和 Intel，已通过 Apple 公证<br>Windows 版 28 MB，Windows 10 22H2 或 Windows 11（x64），<a href="#faq-windows">安装说明</a></p>
+<main>
+<section class="hero" aria-labelledby="slogan">
+  <div class="wrap hero-inner">
+    <div class="intro">
+      <p class="eyebrow"><svg aria-hidden="true"><use href="#lock"/></svg>离线输入 <span>·</span> 免费无广告</p>
+      <h1 id="slogan">注重隐私，<br><em>还更懂你</em>的输入法</h1>
+      <p class="lead">拼音打错了，帮你纠正。常用的词，优先出现。<br>你打的字，始终留在自己的设备上。</p>
+      <div class="actions" aria-label="选择下载平台">
+        <a class="button primary" href="https://apps.apple.com/app/id6846534245" aria-label="前往 App Store 下载 iPhone 版"><svg aria-hidden="true"><use href="#iphone"/></svg>iPhone 版</a>
+        <a class="button dl" href="https://github.com/haoyongapp/haoyong-releases/releases/download/v0.3.10/Haoyong-0.3.10.pkg" aria-label="下载 Mac 版"><svg aria-hidden="true"><use href="#mac"/></svg>Mac 版</a>
+        <a class="button dl-win" href="https://github.com/haoyongapp/haoyong-releases/releases/download/windows-v0.3.0/Haoyong-0.3.0-x64.msi" aria-label="下载 Windows 版"><svg aria-hidden="true"><use href="#win"/></svg>Windows 版</a>
+      </div>
+      <a class="plain" href="#install">系统要求与安装说明 <span>↓</span></a>
+    </div>
+    <div class="showcase" id="skins">
+      <div class="scene" id="keyboard" data-cat="roman">
+        <span class="spark" aria-hidden="true">✦</span>
+        <div class="message">你好呀，<span id="cat-name">Roman</span><i></i></div>
+        <img id="cat" src="img/roman-portrait.png" width="270" height="270" alt="">
+        <div class="keyboard"><img src="img/cats.webp" alt="Roman 深蓝星空键盘，空格键上趴着一只小黑猫" fetchpriority="high"></div>
+      </div>
+      <div class="picker" role="group" aria-label="预览猫咪皮肤">
+        <button type="button" data-preview="kaka" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>卡卡</button>
+        <button type="button" data-preview="roman" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg>Roman</button>
+      </div>
+      <small>iPhone 版 0.1.2 · 日夜皮肤预览</small>
     </div>
   </div>
+</section>
 
+<section class="wrap block split" id="features">
+  <div>
+    <h2>手快一点，<br>也能打得准。</h2>
+    <div class="modes" role="group" aria-label="查看 iPhone 键盘实例">
+      <button type="button" aria-pressed="true" data-shot="correction-detail"><b>拼音纠错</b><span>错按或颠倒字母时，蓝圈会提示可能拼错的位置。</span></button>
+      <button type="button" aria-pressed="false" data-shot="starlight-mixed"><b>中英混输</b><span>直接打 geiwofageemail，选「给我发个 email」。</span></button>
+      <button type="button" aria-pressed="false" data-shot="numbers-calculator"><b>随手算一算</b><span>输入 128+567，轻点候选栏里的 695 就能填入结果。</span></button>
+    </div>
+  </div>
+  <div class="example">
+    <div id="example-text">我已经发给你了</div>
+    <div class="capture"><img id="example-keyboard" src="img/correction-detail.webp" alt="拼音纠错键盘示例" loading="lazy"></div>
+  </div>
+</section>
+
+<div class="wash">
+<section class="wrap block split" id="learn">
+  <div>
+    <h2>常用的词，<br>慢慢排到前面。</h2>
+    <p>选词的次数多了，它就记住了你的习惯。还会结合前文推荐候选词，比如在「慢慢」后打 de，优先给出「地」，在「跑」后打 de，则是「得」。</p>
+    <details id="accuracy"><summary>看看桌面版的输入测试</summary><p>在 98 句日常、工作和游戏对话中，首次整句输入的首选准确率为 88.8%，安装语法模型后为 91.8%。改成逐词输入并重复到第四遍，首选准确率为 97.3%。数据测于桌面版 0.2.4，实际结果随版本和输入内容而变化。</p></details>
+  </div>
   <div class="demo" id="demo">
-    <label class="demo-label" for="demo-input">试试看：打 <kbd>l</kbd>，选「了」</label>
-    <div class="demo-field">
-      <input id="demo-input" value="l" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="12" aria-describedby="demo-msg">
-    </div>
-    <ol class="cands" id="cands" aria-label="候选"></ol>
-    <div class="tally" aria-hidden="true">
-      <span class="t" data-i="1">了</span><i></i><span class="t" data-i="2">了</span><i></i><span class="t" data-i="3">了</span>
-    </div>
-    <p class="demo-msg" id="demo-msg" aria-live="polite">别的输入法给你「来」。选三次「了」，看看会怎样。</p>
-    <button class="again" id="again" type="button" hidden>重来一遍</button>
-  </div>
-
-  <a class="more" href="#learn">看看它怎么学你<svg viewBox="0 0 12 16" aria-hidden="true"><path d="M6 1v13m0 0L1 9m5 5 5-5"/></svg></a>
-</section>
-
-<section class="sec pains" aria-labelledby="pains-h">
-  <h2 id="pains-h"><span class="cl">换输入法的人，</span><span class="cl">通常是被这三件事逼的</span></h2>
-  <ul>
-    <li><span class="tag" aria-hidden="true">弹窗</span><div><strong>广告和弹窗。</strong><p>打着字，新闻推送和皮肤商城先跳了出来。</p></div></li>
-    <li><span class="tag" aria-hidden="true">上传</span><div><strong>打的字去了哪儿。</strong><p>联网输入法要把内容发到服务器才能「云联想」，你没法知道它存了什么。</p></div></li>
-    <li><span class="tag" aria-hidden="true">不学</span><div><strong>自带的不够懂你。</strong><p>系统拼音整句常出错，同一个词你选了一百次，它还是排在第三。</p></div></li>
-  </ul>
-  <p class="resolve">好用输入法把这三件事一起解决：智能全部放在你的 Mac 本机里做。</p>
-</section>
-
-<section class="sec privacy" id="privacy" aria-labelledby="privacy-h">
-  <div class="privacy-main">
-    <h2 id="privacy-h"><span class="cl">你打的字，</span><span class="cl">只在你的 Mac 上</span></h2>
-    <p>好用输入法学习的是「你打了哪几个字母、选了哪个词」的次数，存在你自己的 <code>~/Library/Haoyong/</code> 里。完整的句子它从来不存。</p>
-    <p>想看它学了什么，打开设置就能看到每一条，也能删掉。</p>
-  </div>
-  <div class="net">
-    <h3>好用输入法只会在这三种情况下联网</h3>
-    <ol>
-      <li><span class="num" aria-hidden="true">一</span><p>你自己打开了多设备同步</p></li>
-      <li><span class="num" aria-hidden="true">二</span><p>你点了「下载语法模型」</p></li>
-      <li><span class="num" aria-hidden="true">三</span><p>每天一次检查有没有新版本<small>可以关掉；只发送一个随机编号和版本号，用来统计有多少人在用</small></p></li>
-    </ol>
-  </div>
-  <aside class="sync">
-    <h3><span class="cl">多台电脑，</span><span class="cl">学的东西跟着走</span></h3>
-    <p>在一台电脑上学会的词，另一台也会用。只有 Mac 可以用 iCloud；要和 Windows 互相同步，两边登录同一个好用账号。同步前先在本机用你的密钥加密，服务器上只存得到密文。</p>
-  </aside>
-</section>
-
-<section class="sec learn" id="learn" aria-labelledby="learn-h">
-  <h2 id="learn-h"><span class="cl">选三次「了」，</span><span class="cl">它就记住了</span></h2>
-  <div class="learn-body">
-    <p>你打 <kbd>l</kbd>，想要的是「了」，别的输入法偏偏给你「来」。在好用输入法里选三次「了」，下一次它就排在第一位。</p>
-    <p>它还会看前一两个字：在「慢慢」后面打 <kbd>de</kbd>，它给你「地」；在「跑」后面打 <kbd>de</kbd>，它给你「得」。</p>
-  </div>
-  <table class="examples">
-    <thead><tr><th scope="col">你打的</th><th scope="col">它给的首选</th><th scope="col">为什么</th></tr></thead>
-    <tbody>
-      <tr><td><kbd>l</kbd><small>第四次</small></td><td><span class="cells"><b>了</b></span></td><td><span class="cells steps small" aria-hidden="true"><b class="t"><span>了</span><i>没选过</i></b><b class="h"><span>了</span><i>选过一次</i></b><b>了<i>选过三次</i></b></span><span class="why">你选过三次「了」，它就从空心描成了实心</span></td></tr>
-      <tr><td><kbd>feichang<mark>f</mark>e</kbd></td><td><span class="cells"><b>非</b><b>常</b><b>地</b></span></td><td>d 按成了旁边的 f，它照样认出你要打的是 feichangde</td></tr>
-      <tr><td><kbd>mignbai</kbd></td><td><span class="cells"><b>明</b><b>白</b></span></td><td>两个字母按反了，首选照样是你要的</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<section class="sec accuracy" id="accuracy" aria-labelledby="acc-h">
-  <h2 id="acc-h"><span class="cl">第一次打的句子，</span><span class="cl">也大多是对的</span></h2>
-  <p class="acc-lede">整句输入时，首选就是你要的那句话的比例。同一组 98 句日常、工作和游戏聊天里，装上语法模型的好用输入法是 91.8%，不装也有 88.8%。一个词一个词地打，同样的话打过几遍之后，好用输入法的首选准确率到 97.3%。</p>
-  <div class="bars" role="img" aria-label="整句首选准确率：好用输入法装语法模型 91.8%，不装 88.8%；按词输入、打过几遍之后 97.3%">
-    <div class="bar main"><span class="who">好用<small>装上语法模型</small></span><span class="track"><span class="fill" style="--v:91.8"></span></span><span class="val">91.8%</span></div>
-    <div class="bar plain"><span class="who">好用<small>不装语法模型</small></span><span class="track"><span class="fill" style="--v:88.8"></span></span><span class="val">88.8%</span></div>
-    <div class="bar learned"><span class="who">好用<small>打过几遍之后</small></span><span class="track"><span class="fill" style="--v:97.3"></span></span><span class="val">97.3%</span></div>
-  </div>
-  <p class="foot">测试方法：模拟真实打字，第一次见到的句子只看首选，不翻页。前两条是整句一次打完；最后一条是一个词一个词地打，同一组句子打到第 4 遍时的结果。数字测于 0.2.4 发布版。语法模型是设置里可选下载的增强包（约 400 MB）。测试语料和工具在项目里，结果会随版本更新。</p>
-</section>
-
-<section class="sec features" id="features" aria-labelledby="feat-h">
-  <h2 id="feat-h">细节都替你想好了</h2>
-  <dl>
-    <div><dt>打错也能对</dt><dd>相邻键按错、多按一个键、两个键按反，候选后面带一个小魔法棒</dd></div>
-    <div><dt>键盘连击</dt><dd>同一个键 45 毫秒内按了两次，只算一次</dd></div>
-    <div><dt>中英混打</dt><dd>拼音状态下打 <kbd>github</kbd>，回车就是 github</dd></div>
-    <div><dt>写代码不打扰</dt><dd>终端、Xcode、VS Code 里默认英文</dd></div>
-    <div><dt>emoji</dt><dd>打 <kbd>ke</kbd> 也能出 🉑，不想要可以关掉</dd></div>
-    <div><dt>专业词包</dt><dd>IT、医学、法律、地名、历史名人、诗词，需要哪个开哪个</dd></div>
-    <div><dt>自动更新</dt><dd>有新版本时菜单里会提示，更新包有签名校验</dd></div>
-    <div><dt>六款皮肤</dt><dd>原生、橘红、墨黑、玻璃、纸白、极简，支持竖排；样子在下面</dd></div>
-  </dl>
-  <dl class="skins" aria-label="六款皮肤的候选窗">
-    <div><dt>原生</dt><dd><img src="img/skin-native.webp" width="318" height="41" alt="原生皮肤的候选窗：1 你好 2 拟好 3 你 4 呢 5 尼" loading="lazy"></dd></div>
-    <div><dt>橘红</dt><dd><img src="img/skin-orange.webp" width="318" height="41" alt="橘红皮肤的候选窗，选中的「你好」是橘红色字" loading="lazy"></dd></div>
-    <div><dt>墨黑</dt><dd><img src="img/skin-ink.webp" width="338" height="43" alt="墨黑皮肤的候选窗" loading="lazy"></dd></div>
-    <div><dt>玻璃</dt><dd><img src="img/skin-glass.webp" width="334" height="43" alt="玻璃皮肤的候选窗" loading="lazy"></dd></div>
-    <div><dt>纸白</dt><dd><img src="img/skin-paper.webp" width="334" height="43" alt="纸白皮肤的候选窗" loading="lazy"></dd></div>
-    <div><dt>极简</dt><dd><img src="img/skin-minimal.webp" width="298" height="39" alt="极简皮肤的候选窗" loading="lazy"></dd></div>
-  </dl>
-</section>
-
-<section class="sec install" id="install" aria-labelledby="inst-h">
-  <h2 id="inst-h"><span class="cl">三步装好，</span><span class="cl">不用写配置</span></h2>
-  <ol>
-    <li><span class="num" aria-hidden="true">一</span><p><strong>下载并打开安装包</strong>，输入一次管理员密码（输入法要装进系统的输入法文件夹）</p></li>
-    <li><span class="num" aria-hidden="true">二</span><p><strong>把它加进输入法列表</strong>：打开「系统设置 › 键盘」，在「输入法」旁点「编辑…」，再点「＋」，在「简体中文」里选「好用输入法」（英文系统里叫 Haoyong Pinyin），点「添加」。新版 macOS 不让 App 自己启用输入法，这一步要你手动做一次；系统问「允许」时点允许</p></li>
-    <li><span class="num" aria-hidden="true">三</span><p><strong>开始打字。</strong>想要整句更准，在设置里下载语法模型增强包（约 400 MB）</p></li>
-  </ol>
-</section>
-
-<section class="sec faq" id="faq" aria-labelledby="faq-h">
-  <h2 id="faq-h">常见问题</h2>
-  <div class="qa">
-    <details><summary>英文系统里为什么叫 Haoyong Pinyin？</summary><p>输入法列表的名字跟着系统语言走，和系统自带的「Pinyin – Simplified」一样。想让它和系统都显示中文：在「系统设置 › 通用 › 语言与地区」里把「简体中文」拖到第一位，注销重新登录一次。</p></details>
-    <details id="faq-windows"><summary>Windows 版怎么装？</summary><p>支持 Windows 10 22H2 和 Windows 11（x64），安装要管理员权限。安装包还没有签名，打开时如果出现「Windows 已保护你的电脑」，点「更多信息」，再点「仍要运行」。装好后打开「设置 › 时间和语言 › 语言和区域」，在「中文（简体）」的「语言选项」里点「添加键盘」，选「好用输入法」，之后用 Win + 空格切换。</p></details>
-    <details><summary>免费吗？</summary><p>免费下载、免费使用，没有内购，也没有会员。</p></details>
-    <details><summary>你说不上传，我怎么确认？</summary><p>联网的三种情况都写在上面，你可以用任何抓包工具验证。学习记录在设置的「学习记录」里，每一条都能看、能删。</p></details>
-    <details><summary>和系统自带的拼音比，换过来要重新习惯吗？</summary><p>按键习惯一样：全拼、Shift 切换中英文、数字键选词、<kbd>-</kbd> <kbd>=</kbd> 翻页。头几天它在学你，越用越顺手。</p></details>
-    <details><summary>支持双拼、五笔、iPhone 吗？</summary><p>现在只有 Mac 版的全拼。</p></details>
-    <details><summary>怎么卸载？</summary><p>打开好用输入法的设置，在「关于」页最下面点「卸载…」，输一次管理员密码就行。卸载时可以选择保留还是删除学习记录（在 <code>~/Library/Haoyong/</code>）。0.2.1 及更早的版本没有这个按钮：先在「系统设置 › 键盘 › 输入法」里把它移除，再删掉 <code>/Library/Input Methods/Haoyong.app</code>。</p></details>
-    <details><summary>词库是哪来的？</summary><p>主词库和语法模型来自开源项目「万象拼音」（CC BY 4.0），专业词包来自清华大学 THUOCL（MIT）。完整的开源组件列表在<a href="https://github.com/haoyongapp/haoyong-releases">发布页</a>。</p></details>
+    <label for="demo-input">试试看，连续选三次「了」</label>
+    <input id="demo-input" value="l" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="12" aria-describedby="demo-msg">
+    <ol id="cands" aria-label="候选"></ol>
+    <p id="demo-msg" aria-live="polite">这是一段选词演示，记录仅在本页生效。</p>
+    <button id="again" type="button" hidden>再试一次</button>
   </div>
 </section>
-
-<section class="sec final" aria-labelledby="final-h">
-  <h2 id="final-h" class="copybook small" aria-label="注重隐私，还更懂你">
-    <span class="ch ink" aria-hidden="true"><span>注</span></span><span class="ch ink" aria-hidden="true"><span>重</span></span><span class="ch ink" aria-hidden="true"><span>隐</span></span><span class="ch ink" aria-hidden="true"><span>私</span></span><span class="ch ink punct" aria-hidden="true"><span>，</span></span><span class="ch ink" aria-hidden="true"><span>还</span></span><span class="ch ink" aria-hidden="true"><span>更</span></span><span class="ch ink" aria-hidden="true"><span>懂</span></span><span class="ch ink" aria-hidden="true"><span>你</span></span>
-  </h2>
-  <p class="final-lede">下载好用输入法，让输入法开始学你。</p>
-  <div class="cta">
-    <a class="btn dl" href="https://github.com/haoyongapp/haoyong-releases/releases/download/v0.3.10/Haoyong-0.3.10.pkg">
-      <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 3v12m0 0-5-5m5 5 5-5M4 19h14"/></svg>下载 Mac 版</a>
-    <a class="btn alt dl-win" href="https://github.com/haoyongapp/haoyong-releases/releases/download/windows-v0.3.0/Haoyong-0.3.0-x64.msi">
-      <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 3v12m0 0-5-5m5 5 5-5M4 19h14"/></svg>下载 Windows 版</a>
-    <p class="fine">免费 · 没有广告 · Mac 版已通过 Apple 公证</p>
-  </div>
-</section>
-
-</main>
-
-<footer class="bottom">
-  <p>好用输入法 0.3.10 · <a href="https://github.com/haoyongapp/haoyong-releases/releases">所有版本和更新说明</a> · <a href="privacy.html">隐私政策</a></p>
-  <p>用到的开源项目：librime（BSD）、万象拼音（CC BY 4.0）、THUOCL（MIT）、Sparkle（MIT）、霞鹜文楷（SIL OFL，本页字体）</p>
-</footer>
-
 </div>
-<script src="main.js" defer></script>
+
+<section class="wrap block split" id="privacy">
+  <div>
+    <div class="shield"><svg aria-hidden="true"><use href="#lock"/></svg></div>
+    <h2>打过的话，<br>留在自己的设备上。</h2>
+    <a class="plain" href="privacy.html">阅读隐私政策 <svg aria-hidden="true"><use href="#link"/></svg></a>
+  </div>
+  <div class="facts">
+    <h3>键盘离线工作</h3>
+    <p>iPhone 键盘无需开启「完全访问」也能打字。开启后，可以使用按键振动，读取主 App 里的设置，键盘依然不联网。</p>
+    <h3>学习记录由你管理</h3>
+    <p>只记录选词次数，不保存完整句子。你可以随时在设置中查看、删除或关闭学习记录。</p>
+    <h3>多台设备，按需同步</h3>
+    <p>同步默认关闭。打开后，可以用 iCloud 在 iPhone 与 Mac 间同步学习记录、自定义词条和字数统计。要和 Windows 同步，请登录同一个好用账号。</p>
+  </div>
+</section>
+<section id="install">
+  <div class="wrap block split">
+    <div>
+      <h2>选好设备，开始打字。</h2>
+      <div class="actions">
+        <a class="button primary" href="https://apps.apple.com/app/id6846534245" aria-label="在 App Store 下载 iPhone 版"><svg aria-hidden="true"><use href="#iphone"/></svg>iPhone 版</a>
+        <a class="button dl" href="https://github.com/haoyongapp/haoyong-releases/releases/download/v0.3.10/Haoyong-0.3.10.pkg" aria-label="下载 Mac 版"><svg aria-hidden="true"><use href="#mac"/></svg>Mac 版</a>
+        <a class="button dl-win" href="https://github.com/haoyongapp/haoyong-releases/releases/download/windows-v0.3.0/Haoyong-0.3.0-x64.msi" aria-label="下载 Windows 版"><svg aria-hidden="true"><use href="#win"/></svg>Windows 版</a>
+      </div>
+    </div>
+    <div>
+      <details id="faq-ios" open><summary>iPhone · iOS 17 或更高版本</summary><p>在 App Store 安装后，依次打开「设置 › 通用 › 键盘 › 键盘 › 添加新键盘」，选择「好用输入法」。打字时长按地球图标即可切换。</p></details>
+      <details id="faq-mac"><summary>Mac · macOS 14 或更高版本</summary><p>支持 Apple 芯片和 Intel。打开已通过 Apple 公证的安装包，按提示安装。前往「系统设置 › 键盘 › 输入法 › 编辑」，点「＋」，在「简体中文」中选择「好用输入法」并添加。英文系统中名称为 Haoyong Pinyin。</p></details>
+      <details id="faq-windows"><summary>Windows · 10 22H2 或 11（x64）</summary><p>安装需要管理员权限。安装包暂未签名，请确认来自好用输入法官方发布页。安装后进入「设置 › 时间和语言 › 语言和区域」，在「中文（简体）」的语言选项里点「添加键盘」，选择「好用输入法」。按 Win + 空格切换。</p></details>
+    </div>
+  </div>
+</section>
+<section id="faq" class="wrap block split">
+  <h2>常见问题</h2>
+  <div class="qa">
+    <details><summary>使用好用输入法需要付费吗？</summary><p>免费下载和使用。打字无需注册账号，也没有广告。</p></details>
+    <details><summary>iPhone 支持哪些输入方式？</summary><p>支持全拼、双拼、九宫格和模糊音。你也可以自选按键音效、皮肤和候选词字号。</p></details>
+    <details><summary>怎样在白天和夜晚用不同的皮肤？</summary><p>iPhone 版 0.1.2 新增「日夜自动切换」。在好用输入法 App 中打开「皮肤」，启用自动切换，分别选择两套皮肤。要让键盘读取主 App 的设置，请为键盘开启「允许完全访问」。</p><p>在全局搜索等界面，键盘皮肤可能无法随系统切换。可改用「日出日落」或「自定时间」。按日出日落切换只需大致位置，换城市后打开一次 App 就能更新。</p></details>
+    <details><summary>电脑上有哪些快捷键和皮肤？</summary><p>Mac 上可以用 Shift 切换中英文，用数字键选词，用减号和等号翻页。候选窗支持竖排，可选原生、橘红、墨黑、玻璃、纸白和极简。</p></details>
+    <details><summary>如何卸载 Mac 版？</summary><p>打开好用输入法设置，前往「关于」页面底部，点「卸载…」。可以选择保留或删除学习记录。</p></details>
+    <details><summary>词库来自哪里？</summary><p>主词库和语法模型来自万象拼音（CC BY 4.0），专业词包来自清华大学 THUOCL（MIT）。引擎使用 librime（BSD）。更多开源项目信息请看<a href="https://github.com/haoyongapp/haoyong-releases">发布页</a>。</p></details>
+  </div>
+</section>
+</main>
+<footer class="bottom wrap">
+  <span>好用输入法 · Haoyong Pinyin</span>
+  <div><a href="https://github.com/haoyongapp/haoyong-releases/releases">桌面版更新记录</a><a href="privacy.html">隐私政策</a><a href="#top">回到顶部 ↑</a></div>
+</footer>
 </body>
 </html>
