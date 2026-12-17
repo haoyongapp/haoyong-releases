@@ -163,5 +163,11 @@ details[open] summary:after{content:"−"}
   .subnav-links a[aria-current]{color:var(--blue)}
   .subnav-links a::after{display:none}
   .top nav a:not(.other-link){display:none}.other-link{font-size:14px;padding:10px 0}
+  .top nav{gap:14px}.brand,.top nav a,.top-dl{white-space:nowrap}
+  .top-policy .top-dl{display:none}.top-policy nav{gap:20px}
   html{scroll-padding-top:56px}
 }
+
+/* 隐私政策在 iPhone App 里打开（privacy.html?in=app）：只显示政策本身 */
+.in-app .top,.in-app .bottom{display:none}
+.in-app .policy{padding-top:36px}

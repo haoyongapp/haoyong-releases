@@ -427,5 +427,6 @@ summary:hover{color:var(--blue)}
   .subnav-links a[aria-current]{color:var(--blue)}
   .subnav-links a::after{display:none}
   .top nav a:not(.other-link){display:none}.other-link{font-size:14px;padding:10px 0}
+  .top nav{gap:14px}.brand,.top nav a,.top-dl{white-space:nowrap}
   html{scroll-padding-top:56px}
 }
