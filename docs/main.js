@@ -93,14 +93,12 @@ function wireChoices(selector, onChange) {
     });
   }
 }
-wireChoices("[data-preview]", button => {
-  const cat = button.dataset.preview;
-  document.getElementById("keyboard").dataset.cat = cat;
-  document.getElementById("cat-name").textContent = button.textContent;
-  document.getElementById("cat").src = "img/" + cat + "-portrait.png";
-  document.querySelector(".keyboard img").alt = cat === "roman"
-    ? "Roman 深蓝星空键盘，空格键上趴着一只小黑猫"
-    : "卡卡暖橙格纹键盘，空格键上趴着一只火焰布偶猫";
+// 猫咪皮肤预览：默认随系统深浅色（卡卡 / Roman），点过之后以访客的选择为准
+let catChosen = false;
+wireChoices("[data-preview]", button => { catChosen = true; hySetCat(button.dataset.preview); });
+const darkQuery = window.matchMedia && matchMedia("(prefers-color-scheme: dark)");
+if (darkQuery && darkQuery.addEventListener) darkQuery.addEventListener("change", e => {
+  if (!catChosen) hySetCat(e.matches ? "roman" : "kaka");
 });
 
 const examples = {

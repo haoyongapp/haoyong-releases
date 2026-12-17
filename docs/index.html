@@ -8,10 +8,11 @@
 <meta property="og:title" content="好用输入法 · 注重隐私，还更懂你的输入法">
 <meta property="og:description" content="离线输入，智能纠错，常用词越打越顺手。支持 iPhone、Mac 和 Windows。">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d1c" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="img/favicon-64.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=1219">
-<script src="main.js?v=1216" defer></script>
+<link rel="stylesheet" href="style.css?v=1220">
+<script src="main.js?v=1220" defer></script>
 <script src="subnav.js?v=1217" defer></script>
 </head>
 <body id="top">
@@ -59,6 +60,21 @@
         <button type="button" data-preview="roman" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg>Roman</button>
       </div>
       <small>iPhone 版 0.1.2 · 日夜皮肤预览</small>
+      <script>
+        // 日夜皮肤预览：浅色模式显示卡卡，深色模式显示 Roman；访客手动选过后不再跟随
+        window.hySetCat = function (cat) {
+          var scene = document.getElementById("keyboard");
+          scene.dataset.cat = cat;
+          document.getElementById("cat-name").textContent = cat === "roman" ? "Roman" : "卡卡";
+          document.getElementById("cat").src = "img/" + cat + "-portrait.png";
+          scene.querySelector(".keyboard img").alt = cat === "roman"
+            ? "Roman 深蓝星空键盘，空格键上趴着一只小黑猫"
+            : "卡卡暖橙格纹键盘，空格键上趴着一只火焰布偶猫";
+          document.querySelectorAll("[data-preview]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.preview === cat)); });
+        };
+        var hyDark = window.matchMedia && matchMedia("(prefers-color-scheme: dark)");
+        hySetCat(hyDark && hyDark.matches ? "roman" : "kaka");
+      </script>
     </div>
   </div>
 </section>

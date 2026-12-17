@@ -415,6 +415,17 @@
     });
   });
   bindSeg("skin", "skin"); bindSeg("mode", "mode"); bindSeg("orient", "orient");
+  // 浅色 / 深色默认跟随系统；访客点过「浅色」「深色」后以访客的选择为准
+  let modeChosen = false;
+  const modeButtons = $$("button[data-mode]", skinStage);
+  modeButtons.forEach(b => b.addEventListener("click", e => { if (e.isTrusted) modeChosen = true; }));
+  const darkQuery = matchMedia("(prefers-color-scheme: dark)");
+  const followScheme = () => {
+    const want = darkQuery.matches ? "dark" : "light";
+    if (!modeChosen && skinState.mode !== want) modeButtons.find(b => b.dataset.mode === want).click();
+  };
+  followScheme();
+  darkQuery.addEventListener && darkQuery.addEventListener("change", followScheme);
   // 空闲时预取其他皮肤图
   (window.requestIdleCallback || (f => setTimeout(f, 2000)))(() => {
     for (const s of Object.keys(SKINS)) for (const m of ["light", "dark"]) for (const v of ["", "-v"]) new Image().src = `../img/desktop/${s}-${m}${v}.webp`;

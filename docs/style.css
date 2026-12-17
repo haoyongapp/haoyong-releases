@@ -1,8 +1,8 @@
-:root{--blue:#364cef;--ink:#131730;--text:#555e77;--line:#dfe4f2;--grad:linear-gradient(110deg,#1575ff 0%,#503dff 60%,#832bef)}
+:root{color-scheme:light dark;--bg:#fff;--blue:#364cef;--ink:#131730;--text:#555e77;--line:#dfe4f2;--grad:linear-gradient(110deg,#1575ff 0%,#503dff 60%,#832bef)}
 *{box-sizing:border-box}
 html{scroll-padding-top:64px}
 body,h1,h2,h3,p,ol,ul{margin:0}
-body{font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+body{font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
 a,button{color:inherit;text-decoration:none;touch-action:manipulation}
 button,input{font:inherit;color:inherit;background:none;padding:0;border:none}
 button,summary{cursor:pointer}
@@ -171,3 +171,40 @@ details[open] summary:after{content:"−"}
 /* 隐私政策在 iPhone App 里打开（privacy.html?in=app）：只显示政策本身 */
 .in-app .top,.in-app .bottom{display:none}
 .in-app .policy{padding-top:36px}
+
+/* 深色模式：跟随系统 */
+@media(prefers-color-scheme:dark){
+  :root{--bg:#0b0d1c;--blue:#8c9cff;--ink:#eef0fa;--text:#a8b0ca;--line:#252a47}
+  .top-dl{background:#fff;color:#131730}
+  .subnav{background:rgba(11,13,28,.82);border-color:#1d2240}
+  .subnav.stuck{box-shadow:0 6px 20px -12px #000c}
+  .subnav-links a[aria-current]{color:var(--ink)}
+  .hero{background:radial-gradient(ellipse 45% 78% at 87% 63%,#2a2266,transparent 85%),radial-gradient(ellipse 54% 62% at 63% 64%,#143565,transparent 91%),linear-gradient(#0b0d1c,#0e1230)}
+  .button{background:#ffffff0f;border-color:#ffffff24;box-shadow:none}
+  .showcase::before{border-color:#ffffff1f}.showcase::after{border-color:#ffffff14}
+  .scene{filter:drop-shadow(0 22px 22px #0009)}
+  .keyboard{box-shadow:0 0 0 7px #1c2144,0 5px 0 7px #2b3160,0 22px 44px #0008}
+  .picker{background:#181c3ad9;box-shadow:0 4px 20px #0006}
+  .picker button{color:#a8b0ca}
+  .picker [aria-pressed=true]{background:#3346d6;color:#fff}
+  .showcase small{color:#7c85a4}
+  .modes button{border-color:#252a47}
+  .modes button[aria-pressed=true]{background:linear-gradient(90deg,#181d42,transparent)}
+  .example{background:linear-gradient(135deg,#16284f,#271f52)}
+  #example-text{background:#0e1230}
+  .wash{background:#0f1229}
+  .demo{background:#151933;box-shadow:0 0 0 1px #252a47}
+  #cands button{background:#20264a}
+  #cands small{color:#8a92b0}
+  #install{background:#05060f;border-block:1px solid #1d2240}
+  #install .button{color:var(--ink)}
+  #install p{color:#a8b0ca}
+}
+@media(prefers-color-scheme:dark) and (max-width:480px){
+  .keyboard{box-shadow:0 0 0 4px #1c2144,0 3px 0 4px #2b3160,0 20px 38px #0008}
+}
+@media(prefers-color-scheme:dark) and (max-width:820px){
+  .subnav-links{background:rgba(11,13,28,.97);border-color:#1d2240;box-shadow:0 18px 30px -20px #000}
+  .subnav-links a{border-color:#1a1e3a}
+  .subnav-links a[aria-current]{color:var(--blue)}
+}
