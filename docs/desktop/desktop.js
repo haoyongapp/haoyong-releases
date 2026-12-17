@@ -23,7 +23,7 @@
     return "other";
   }
   const os = detect();
-  const primary = $("#dl-primary"), secondary = $("#dl-secondary"), note = $("#dl-note"), navDl = $(".nav-dl");
+  const primary = $("#dl-primary"), secondary = $("#dl-secondary"), note = $("#dl-note");
   if (os === "mac" || os === "windows") {
     const d = DL[os], other = os === "mac" ? "windows" : "mac";
     primary.href = d.url;
@@ -31,8 +31,6 @@
     secondary.href = "#" + other;
     secondary.textContent = other === "mac" ? "Mac 版" : "Windows 版";
     note.textContent = d.note;
-    navDl.textContent = d.label;
-    navDl.href = d.url;
     const card = document.getElementById(os);
     card.classList.add("current");
     card.querySelector(".badge").hidden = false;
@@ -422,17 +420,38 @@
     for (const s of Object.keys(SKINS)) for (const m of ["light", "dark"]) for (const v of ["", "-v"]) new Image().src = `../img/desktop/${s}-${m}${v}.webp`;
   });
 
-  /* ---------- 导航、进场、常见问题 ---------- */
-  const nav = $("#nav");
-  const onScroll = () => nav.classList.toggle("scrolled", scrollY > 8);
+  /* ---------- 二级导航 ---------- */
+  const subnav = $("#subnav"), toggle = $("#subnav-toggle"), sublinks = $("#subnav-links");
+  const setOpen = open => { toggle.setAttribute("aria-expanded", String(open)); sublinks.classList.toggle("open", open); };
+  toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
+  sublinks.addEventListener("click", e => { if (e.target.closest("a")) setOpen(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && sublinks.classList.contains("open")) { setOpen(false); toggle.focus(); } });
+  document.addEventListener("click", e => { if (!subnav.contains(e.target)) setOpen(false); });
+  const onScroll = () => subnav.classList.toggle("stuck", scrollY > 0 && subnav.getBoundingClientRect().top <= 0);
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
-  const links = $$(".nav nav a");
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    links.forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + e.target.id));
-  }), { rootMargin: "-45% 0px -50% 0px" });
-  $$("main section[id]").forEach(s => io.observe(s));
+  // 按滚动位置找出当前板块（顶边越过二级导航下方 1/3 屏的最后一个）。
+  // 隐私、常见问题在页头里，不在二级导航中：到了这两个板块就不标二级导航
+  const subA = $$("a", sublinks);
+  const sections = $$("main > section[id]").filter(sec => !sec.classList.contains("hero"));
+  let lockUntil = 0;
+  const mark = id => subA.forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + id));
+  function spy() {
+    if (Date.now() < lockUntil) return;
+    const line = subnav.getBoundingClientRect().bottom + innerHeight / 3;
+    let cur = null;
+    sections.forEach(sec => { if (sec.getBoundingClientRect().top <= line) cur = sec.id; });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) cur = sections.at(-1).id;
+    mark(cur);
+  }
+  addEventListener("scroll", spy, { passive: true });
+  addEventListener("resize", spy);
+  // 点了哪个就先标哪个，平滑滚动结束前不被中途经过的板块抢走
+  $$('a[href^="#"]').forEach(a => a.addEventListener("click", () => {
+    mark(a.getAttribute("href").slice(1)); lockUntil = Date.now() + 900; setTimeout(spy, 950);
+  }));
+  spy();
 
+  /* ---------- 进场、常见问题 ---------- */
   if (!reduced && "IntersectionObserver" in window) {
     const rv = new IntersectionObserver(es => es.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add("in"); rv.unobserve(e.target); }
