@@ -420,37 +420,6 @@
     for (const s of Object.keys(SKINS)) for (const m of ["light", "dark"]) for (const v of ["", "-v"]) new Image().src = `../img/desktop/${s}-${m}${v}.webp`;
   });
 
-  /* ---------- 二级导航 ---------- */
-  const subnav = $("#subnav"), toggle = $("#subnav-toggle"), sublinks = $("#subnav-links");
-  const setOpen = open => { toggle.setAttribute("aria-expanded", String(open)); sublinks.classList.toggle("open", open); };
-  toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
-  sublinks.addEventListener("click", e => { if (e.target.closest("a")) setOpen(false); });
-  document.addEventListener("keydown", e => { if (e.key === "Escape" && sublinks.classList.contains("open")) { setOpen(false); toggle.focus(); } });
-  document.addEventListener("click", e => { if (!subnav.contains(e.target)) setOpen(false); });
-  const onScroll = () => subnav.classList.toggle("stuck", scrollY > 0 && subnav.getBoundingClientRect().top <= 0);
-  addEventListener("scroll", onScroll, { passive: true }); onScroll();
-  // 按滚动位置找出当前板块（顶边越过二级导航下方 1/3 屏的最后一个）。
-  // 隐私、常见问题在页头里，不在二级导航中：到了这两个板块就不标二级导航
-  const subA = $$("a", sublinks);
-  const sections = $$("main > section[id]").filter(sec => !sec.classList.contains("hero"));
-  let lockUntil = 0;
-  const mark = id => subA.forEach(a => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + id));
-  function spy() {
-    if (Date.now() < lockUntil) return;
-    const line = subnav.getBoundingClientRect().bottom + innerHeight / 3;
-    let cur = null;
-    sections.forEach(sec => { if (sec.getBoundingClientRect().top <= line) cur = sec.id; });
-    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) cur = sections.at(-1).id;
-    mark(cur);
-  }
-  addEventListener("scroll", spy, { passive: true });
-  addEventListener("resize", spy);
-  // 点了哪个就先标哪个，平滑滚动结束前不被中途经过的板块抢走
-  $$('a[href^="#"]').forEach(a => a.addEventListener("click", () => {
-    mark(a.getAttribute("href").slice(1)); lockUntil = Date.now() + 900; setTimeout(spy, 950);
-  }));
-  spy();
-
   /* ---------- 进场、常见问题 ---------- */
   if (!reduced && "IntersectionObserver" in window) {
     const rv = new IntersectionObserver(es => es.forEach(e => {
